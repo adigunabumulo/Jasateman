@@ -1,6 +1,6 @@
 // GANTI nomor di bawah dengan nomor WhatsApp admin JASTEM.
 // Format: kode negara + nomor, tanpa tanda +, spasi, atau angka 0 di depan.
-// Contoh format Indonesia: 62812xxxxxxx
+// Contoh format Indonesia: 6287844543353
 const ADMIN_WHATSAPP = "6287844543353";
 
 document.getElementById("year").textContent = new Date().getFullYear();
