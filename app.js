@@ -1,7 +1,7 @@
 // GANTI nomor di bawah dengan nomor WhatsApp admin JASTEM.
 // Format: kode negara + nomor, tanpa tanda +, spasi, atau angka 0 di depan.
 // Contoh format Indonesia: 62812xxxxxxx
-const ADMIN_WHATSAPP = "GANTI_DENGAN_NOMOR_ADMIN";
+const ADMIN_WHATSAPP = "6287844543353";
 
 document.getElementById("year").textContent = new Date().getFullYear();
 const dateInput = document.getElementById("date");
@@ -11,7 +11,7 @@ dateInput.min = localToday;
 
 document.getElementById("bookingForm").addEventListener("submit", function(event){
   event.preventDefault();
-  if (ADMIN_WHATSAPP === "GANTI_DENGAN_NOMOR_ADMIN") {
+  if (ADMIN_WHATSAPP === "6287844543353") {
     alert("Nomor WhatsApp admin belum diatur. Buka file app.js lalu ganti ADMIN_WHATSAPP.");
     return;
   }
