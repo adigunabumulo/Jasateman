@@ -1,5 +1,5 @@
 // Nomor WhatsApp admin: gunakan kode negara 62, tanpa tanda + atau angka 0 di depan.
-const ADMIN_WHATSAPP = "GANTI_DENGAN_NOMOR_ADMIN";
+const 6287844543353 = "6287844543353";
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
@@ -13,7 +13,7 @@ dateInput.min = localToday;
 document.getElementById("bookingForm").addEventListener("submit", function (event) {
   event.preventDefault();
 
-  if (ADMIN_WHATSAPP === "087844543353") {
+  if (6287844543353 === "087844543353") {
     alert("Nomor WhatsApp admin belum diatur. Buka app.js lalu isi ADMIN_WHATSAPP.");
     return;
   }
