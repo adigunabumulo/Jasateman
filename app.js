@@ -13,7 +13,7 @@ dateInput.min = localToday;
 document.getElementById("bookingForm").addEventListener("submit", function (event) {
   event.preventDefault();
 
-  if (ADMIN_WHATSAPP === 6287844543353) {
+  if (ADMIN_WHATSAPP === "6287844543353") {
     alert("Nomor WhatsApp admin belum diatur. Buka app.js lalu isi ADMIN_WHATSAPP.");
     return;
   }
