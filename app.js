@@ -1,5 +1,5 @@
 // Nomor WhatsApp admin: gunakan kode negara 62, tanpa tanda + atau angka 0 di depan.
-const ADMIN_WHATSAPP = "GANTI_DENGAN_NOMOR_ADMIN";
+const ADMIN_WHATSAPP = "6287844543353";
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
