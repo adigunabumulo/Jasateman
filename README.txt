@@ -1,17 +1,15 @@
-JASTEM PWA - PAKET AWAL
+JASTEM PWA - V5
+================
 
-1. Buka app.js dan ganti:
-   const ADMIN_WHATSAPP = "GANTI_DENGAN_NOMOR_ADMIN";
-   menjadi nomor admin format internasional tanpa + dan tanpa 0 di depan.
-   Contoh format: 62812xxxxxxx
+Nomor WhatsApp Admin sudah diisi: 6287844543353
 
-2. Upload SEMUA isi folder ini ke repository GitHub bernama jastem-app.
-3. Pada GitHub: Settings > Pages > Build and deployment > Deploy from a branch.
-4. Pilih branch main dan folder /(root), lalu Save.
-5. Tunggu sampai GitHub Pages memberikan alamat website.
+File yang diperbarui:
+- app.js: nomor admin sudah diisi dan pesan WhatsApp dibentuk dengan newline asli.
+- sw.js: cache dinaikkan ke jastem-pwa-v5 dan pembaruan file inti diambil dari server terlebih dahulu.
 
-CATATAN:
-- Paket ini adalah PWA/web app, bukan aplikasi native App Store.
-- Form pesanan membuka WhatsApp dengan teks yang sudah disiapkan.
-- Harga dan ketersediaan layanan perlu dikonfirmasi admin.
-- Jangan memasukkan data pribadi pelanggan ke repository publik.
+PENTING:
+Unggah/replace app.js DAN sw.js ke repository GitHub pada folder yang sama dengan index.html.
+Pastikan Commit changes berhasil. Setelah itu buka website JASTEM, tutup tab lama, lalu buka ulang.
+Jika masih menampilkan versi lama, hapus ikon aplikasi JASTEM dari Home Screen dan data situs/cache JASTEM dari browser, kemudian buka website lagi dan tambahkan kembali ke Home Screen.
+
+Nomor admin menggunakan format internasional tanpa tanda +.
