@@ -15,6 +15,3 @@ CATATAN:
 - Form pesanan membuka WhatsApp dengan teks yang sudah disiapkan.
 - Harga dan ketersediaan layanan perlu dikonfirmasi admin.
 - Jangan memasukkan data pribadi pelanggan ke repository publik.
-
-LOGO JASTEM:
-Ikon saat ini masih berupa monogram sementara. Untuk memasang logo resmi JASTEM, ganti icons/icon-192.png dan icons/icon-512.png dengan file logo resmi berbentuk PNG. Sebaiknya gunakan logo persegi dengan latar transparan.

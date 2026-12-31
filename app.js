@@ -29,7 +29,7 @@ document.getElementById("bookingForm").addEventListener("submit", function(event
     "Kebutuhan: " + val("details"),
     "",
     "Mohon konfirmasi harga dan ketersediaannya. Terima kasih."
-  ].join("\\n");
+  ].join("\n");
   window.location.href = "https://wa.me/" + ADMIN_WHATSAPP + "?text=" + encodeURIComponent(message);
 });
 
